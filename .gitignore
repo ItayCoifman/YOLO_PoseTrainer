@@ -1,0 +1,6 @@
+/yolo_dataset/
+.idea
+#vscode
+.vscode
+#pycache
+__pycache__/
